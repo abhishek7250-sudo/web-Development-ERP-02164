@@ -1,0 +1,8 @@
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: "Segoe UI", sans-serif; background: #faf7ff; color: #24163f; }
+nav { background: #3b1f6b; padding: 14px; text-align: center; }
+nav a { color: #fff; margin: 0 12px; }
+img { display: block; width: 100%; max-height: 300px; object-fit: cover; }
+main { max-width: 700px; margin: auto; padding: 16px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid #3b1f6b; padding: 8px; text-align: left; }

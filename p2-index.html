@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Registration</title>
+  <link rel="stylesheet" href="p2-style.css">
+</head>
+<body>
+  <h1>TechFest Registration</h1>
+  <p>A one-day college technical festival with coding, design and quiz competitions.</p>
+  <form id="regForm">
+    <label for="name">Participant name</label>
+    <input type="text" id="name" name="name" required minlength="3">
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" required>
+    <label for="phone">Phone number (10 digits)</label>
+    <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required>
+    <label for="dob">Date of birth</label>
+    <input type="date" id="dob" name="dob" required>
+    <label for="category">Event category</label>
+    <select id="category" name="category" required>
+      <option value="">Select a category</option>
+      <option>Coding contest</option>
+      <option>Web design</option>
+      <option>Technical quiz</option>
+    </select>
+    <p><label><input type="checkbox" required> I accept the event terms and conditions</label></p>
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+  </form>
+  <p id="msg" role="status"></p>
+  <script src="p2-script.js"></script>
+</body>
+</html>

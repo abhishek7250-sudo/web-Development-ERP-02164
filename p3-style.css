@@ -1,0 +1,10 @@
+body { margin: 0; font-family: "Trebuchet MS", sans-serif; background: #eef1fb; color: #1c2250; }
+header { background: #27327a; color: #fff; text-align: center; padding: 30px 16px; }
+header a { color: #ffd166; }
+header a:hover { color: #fff; }
+main { display: flex; gap: 20px; max-width: 1000px; margin: 30px auto; padding: 0 16px; }
+section { flex: 1; background: #fff; border: 2px solid #27327a; border-radius: 8px; padding: 20px; }
+section:hover { background: #fff4d6; }
+@media (max-width: 700px) {
+  main { flex-direction: column; }
+}

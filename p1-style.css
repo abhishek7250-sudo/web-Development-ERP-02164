@@ -1,0 +1,5 @@
+body{font-family:Verdana,sans-serif;max-width:640px;margin:30px auto;padding:0 16px;line-height:1.6;background:#f2f8f7;color:#12302d}
+h1,h2{color:#0b6b61}
+input,select{display:block;width:100%;box-sizing:border-box;padding:8px;margin:4px 0 14px}
+input[type=radio],input[type=checkbox]{display:inline;width:auto}
+button{padding:9px 20px;margin-right:8px;cursor:pointer}
